@@ -10,4 +10,4 @@ Use Maven to build Bastion and run the associated tests. After checking out the 
 
 # Contributing
 
-Bastion is an open-source project which means that we will gladly accept contributions. Simply fork the repository and submit pull requests for review. Do use standard good coding practice in your submissions and read the [roadmap] which is an indication of what we really need next.
+Bastion is an open-source project which means that we will gladly accept contributions. Simply fork the repository and submit pull requests for review. Do use standard good coding practice in your submissions and read the [roadmap](https://github.com/KPull/Bastion/wiki/Roadmap) which is an indication of what we really need next.
