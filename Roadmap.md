@@ -26,4 +26,7 @@ In this version of Bastion, we support additional types of HTTP APIs.
 
 * Support more types of HTTP APIs:
   * ``application/soap+xml``
+* Add support for importing/running external tests as if they were Bastion tests:
+  * Postman tests
+  * RAML files
 * Add better support for file attachments (binary data) with requests of type ``multipart/form-data``.
