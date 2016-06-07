@@ -3,10 +3,11 @@ This roadmap serves as a guideline for people developing features on Bastion.
 # Version 1.0
 
 First version of Bastion containing the following features:
-* Definition of core library data objects (such as definition of an API Request, Stateful Environments, API Assertions, etc.)
+* Definition of core library data objects and interfaces:
+  * A ``Request`` interface for defining Bastion request objects. Clients will implement the interface to define the different requests they need for their tests.
+  * A ``Bastion`` runner class which allows clients to execute requests and perform assertions on the response. The runner will emit JUnit events so that test GUIs will list the execution and status of APIs.
 * Implement global request attributes. A global request attribute applies to all HTTP requests that Bastion performs. For example, we can set an HTTP header which will be applied to all Bastion requests regardless of each request's individually defined HTTP headers.
-* Implementation of an executor class which is able to execute a single API request, execute any post-execution actions (such as changing the environment) and perform any given assertions.
-* Implementation of a JUnit runner which will be able to run Bastion tests. This allows tools (ie. IDEs, build servers, reporting) which can run JUnit tests to also run Bastion tests and interpret its results.
+* Implementation of a JUnit runner which will be able to run Bastion tests. This allows tools (ie. IDEs, build servers, reporting) which can run JUnit tests to also run Bastion tests and interpret its results. See the note above about the ``Bastion`` class.
 * Defining a user-friendly convention for creating Bastion tests. There are multiple ways of defining this convention and we should investigate the following:
   * *Builder-based*: Use a fluent build to create Bastion tests.
   * *Annotation-based*: Use annotations to decleratively specify Bastion tests.
